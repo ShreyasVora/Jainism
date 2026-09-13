@@ -335,7 +335,7 @@ Baarme athithhi samvi bhaag vrathe paanch athichaar.
 Sachithe nikhivane, sachith vasthu, hetth upar, chhathaa, mahaathamaa, mahaasathi prathiye, asu jathu dhaan dhidhhoo.
 
 Dhevaani boodhhi-e, asujathu fedi, sujathu kidhhu, paraayu fedi, aapnu kidhhu.
-Ana-devaani boodhhi-e, sujathu fedi, asujathu kidhhu, aapnu fedi, paraayu kidhhu.
+Ana-dhevaani boodhhi-e, sujathu fedi, asujathu kidhhu, aapnu fedi, paraayu kidhhu.
 
 Vahorvaa veraa, tari rahiyaa.
 Asur kari, mahaathamaa theriyaa.
@@ -349,6 +349,15 @@ Dhin khsin prathiye anukampaa dhaan na dhidhhu.
 Baarme athithhi samvi bhaag vrath vishaio anero, *je koi athichaar …*
 
 ## 18. Sanle shanaa
+
+Sanle shanaa thanaa paanch athichaar.
+Iha loye par loye, ihalogaa sansa pavoge, paralogaa sansa pavoge, jiviyaa sansa pavoge, maranaa sansa pavoge, kaam bhogaa sansa pavoge.
+
+Ihalocke dhharmanaa prabhaav lage, raaj rudhhi sukh saubhaagiya parivaar vaanchhiyaa.
+Paralocke dhev dhevendhra, vidhyaa dhhar chakra varthi thani, padhvi vaanchhi.
+Sukha aave jivithavya vaanchhiyu, dhukh aave maran vaanchhiyu, kaam bhog thani vaanchhaa kidhhi.
+
+Sanle shanaa vrath vishaio anero, *je koi athichaar …*
 
 ## 19. Thapaachaar
 
