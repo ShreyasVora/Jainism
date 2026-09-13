@@ -307,7 +307,46 @@ Dhasme dhesaa vagaasik vrath vishaio anero, *je koi athichaar …*
 
 ## 16. Agiyaarme
 
+Agiyaarme paushadhho pavaas vrathe paanch athichaar.
+Santhaaru chaara vihi, apari lehiya dhupari lehiya, sajaa santhhaara-e, apari lehiya dhupari lehiya, uchaara paasvan bhoomi.
+Posaha lidhhe, santhhaaraa thani bhoomi na poonji.
+
+Baahiralaa, lahooraa varaa, sthhandil, dhivase shodhhiyaa nahi, parilehiyaa nahi.
+Maathru ana poonjiyu halaaviyu, ana poonji jivaakul bhoomi kaaye paratthavyu.
+
+Paratthavthaa anujaanaha jasugaho na kahiyo. Paratthaviyaa putthe, vaar thran vosire vosire na kahiyo. Posaha saalaa maahi pesthaa, nisihi nisarthaa, aavasahi vaar thran bhani nahi.
+
+Puddhvi up thev vaau vanaspathi thras kaay thanaa, sanghata parithaap, upadhrau hoovaa.
+Santhaaraa porisi thano, vidhhi bhanvo visaariyo.
+Porisi maahi oonghiyaa.
+Avidhhi-e santhhaaro paathhariyo.
+Paarnaa dhick thani chinthaa kidhhi.
+Kaar veraae dhev na vaandhiyaa.
+Parikamnu na kidhhu.
+Posaha asuro lidhho.
+Savero paariyo.
+Parva thithhi-e posaha lidhho nahi.
+
+Agiyaarme paushadhho pavaas vrath vishaio anero, *je koi athichaar …*
+
 ## 17. Baarme
+
+Baarme athithhi samvi bhaag vrathe paanch athichaar.
+Sachithe nikhivane, sachith vasthu, hetth upar, chhathaa, mahaathamaa, mahaasathi prathiye, asu jathu dhaan dhidhhoo.
+
+Dhevaani boodhhi-e, asujathu fedi, sujathu kidhhu, paraayu fedi, aapnu kidhhu.
+Ana-devaani boodhhi-e, sujathu fedi, asujathu kidhhu, aapnu fedi, paraayu kidhhu.
+
+Vahorvaa veraa, tari rahiyaa.
+Asur kari, mahaathamaa theriyaa.
+Mathsar dhhari, dhaan dhidhhu.
+Gunavanth aave, bhakthi na saachavi.
+Chhathi shakthi-e swaami vaathsalya na kidhhu.
+
+Aneraa dhharma kshethra sidhaathaa, chhathi shakthi-e udhariyaa nahi.
+Dhin khsin prathiye anukampaa dhaan na dhidhhu.
+
+Baarme athithhi samvi bhaag vrath vishaio anero, *je koi athichaar …*
 
 ## 18. Sanle shanaa
 
