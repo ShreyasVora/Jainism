@@ -361,11 +361,67 @@ Sanle shanaa vrath vishaio anero, *je koi athichaar …*
 
 ## 19. Thapaachaar
 
+Thapaachaar baar bhedh chha baahiya, chha abhyanthar, anasana muno ariyaa, anasana bhani upvaas vises, parva thithhiye chhathi shakthiye kidhho nahi.
+
+Uno dhari vrath the, paanch saath kodiyaa, unaa rahiyaa nahi. Vruthi sanshep the dhravya bhani, sarva vasthu no sankshep kidhho nahi. Rasa thyaag the vigaya thvaag na kidhho.
+
+Kaay kalesh, lochaa dhick kashta sahan kariyaa nahi.
+Sanlinthaa angopaang sankochi raakhiyaa nahi.
+Pachhkhaan bhaangiyaa, paatlo dagmagtho fediyo nahi.
+
+Gantthasi, porisi, saaddh porisi, puri maddh, ekaasnu, be-aasnu, nivi, aambil, pramukh pachhkhaan paarvu visaariyu.
+Besthaa naukaar na bhaniyo.
+Utth thaa pachhkhaan karvu visaariyu.
+
+Gantthasi oo bhaangiyu, nivi, aambil, upvaas aadhick, thap kari kaachu paani pidhhu. Vaman huvo.
+
+Baahiya thap vishaio anero, *je koi athichaar ...*
+
 ## 20. Abhiyanthar thap
+
+Abhyanthar thap paaya chhitha vinao. Man sudhhe, guru kanhe, aloyana lidhhi nahi. Guru dhath praaya chhita thap lekhaa sudhhe, pahochaariyo nahi.
+
+Dhev guru sangh saahami prathiye vinai saachaviyo nahi.
+Baar vrudhh glaan thapasvi, pramukh nu veyaavach na kidhhu.
+Vaachhanaa, poochhanaa, paraavarthanaa, anuprekshaa, dhharma kathhaa lakshan, panch vidhh svaadhhiyaay na kidhho.
+
+Dhharma dhhyaan, shukla dhhyaan na dhhyaayaa.
+Aarthra dhhyaan, rodhra dhhyaan dhhyaayaa.
+Karma kshay nimithe, logas dhas vis no kaausag na kidhho.
+
+Abhyanthar thap vishaio anero, *je koi athichaar ...*
 
 ## 21. Viriyaachaar
 
+Viriyaachaar naa thran athichaar.
+
+Ani guhiya bala viriyo. Paddhave gunave, vanai veyaavach, dhev poojaa. Saamaayk posaha, dhaan, shil, thap, bhaavnaa dhick, dhharma kruthyane vishe, man vachan kaayaa thanu, chathu bat, chathu viriya, gopaviyu, rudaa panchaang khamaasaman na dhidhhaa.
+
+Vaandhanaa thanaa aavartha vidhhi saachaviyaa nahi.
+Anya chith niraadhar pane betthaa.
+Uthaavaru dhev vandhan parikamnu kidhhu.
+
+Viriyaachaar vishaio anero, *je koi athichaar ...*
+
 ## 22. Naanaa-i
+
+Naanaa-i attha pai vaya,
+Sama sanle hanna pan pannara kamesu,
+Baarasa thap viriya thigam,
+Chauvis ansaya aiyaaraa.
+
+Pari sidhhaanum karne, parthi shedhh, abhaksha ananthakaay, bahubij, bhakshan, mahaarambh, parigrahaa-dhick kidhhaa.
+Jivaa jivaa dhick, sukshma vichaar sadhahiyaa nahi.
+
+Aapni koomthi lage, uth suthra praru panaa kidhhi.
+Thathaa: praanvathi paath, mrushaa vaadh, adhathaadhaan, maithhun, parigrah, krodhh, maan, maayaa, lobhh, raag, dhvesh, kalaha, abhiyaakhyaan, paishunya, rathi arthi, par parivaar, maayaa mrushaa vaadh, mithhyaa thvashalya.
+E addhaar paap sthhaanak, kidhhaa karaaviyaa, anumodhiyaa hoi.
+
+Dhin kruth prathikraman, vinai veyaavach na kidhhaa.
+Aneru je kaay vitharaaagani aaganaa virudhh, kidhhu karaaviyu anumodhiyu hoi.
+
+E chihu prakaar maahe anero, *je koi athichaar ...*
 
 ## 23. Evam kaare
 
+Evam kaare shraavak thane dhharme, shree samakthi moola baar vrath, ek so chovis athichaar maahi anero *je koi athichaar ...*
