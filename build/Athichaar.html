@@ -53,6 +53,17 @@ ul.toc a.dl {
 }
 ul.toc a.dl:hover { text-decoration: underline; }
 p.intro { color: #555; }
+div.table-wrap { overflow-x: auto; margin: 1.4rem 0; }
+table {
+  border-collapse: collapse;
+  font-size: 1.1rem;
+}
+th, td {
+  text-align: left;
+  padding: 0.4rem 1.2rem 0.4rem 0;
+  border-bottom: 1px solid #eee;
+}
+th { border-bottom: 2px solid #999; }
 @media (max-width: 480px) {
   body { font-size: 1.05rem; padding: 1.25rem 1rem 3rem; }
   h1 { font-size: 1.35rem; }
@@ -64,6 +75,8 @@ p.intro { color: #555; }
   ul.toc li { border-bottom-color: #333; }
   ul.toc a.dl { color: #999; }
   p.intro { color: #aaa; }
+  th, td { border-bottom-color: #333; }
+  th { border-bottom-color: #666; }
 }
 @media print {
   nav.top, .no-print { display: none; }
