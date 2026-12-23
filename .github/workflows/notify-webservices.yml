@@ -1,0 +1,35 @@
+name: Notify WebServices
+
+# After a merge here, ask WebServices to open or update its "Bump <this repo>"
+# PR. Merging that PR deploys the change. The bump logic lives in WebServices:
+# .github/workflows/submodule-bumps.yml.
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions: {}
+
+jobs:
+  notify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Get a token from the bump app
+        id: app
+        uses: actions/create-github-app-token@v3
+        with:
+          client-id: ${{ secrets.BUMP_APP_CLIENT_ID }}
+          private-key: ${{ secrets.BUMP_APP_PRIVATE_KEY }}
+          owner: ${{ github.repository_owner }}
+          repositories: WebServices
+          permission-contents: write
+
+      - name: Notify WebServices
+        env:
+          GH_TOKEN: ${{ steps.app.outputs.token }}
+        run: |
+          gh api "repos/${GITHUB_REPOSITORY_OWNER}/WebServices/dispatches" \
+            -f event_type=app-updated \
+            -f "client_payload[repo]=${GITHUB_REPOSITORY#*/}" \
+            -f "client_payload[sha]=${GITHUB_SHA}"
